@@ -2,4 +2,4 @@
   
   ![Laundry Pickup And Delivery Solution](https://admin.ninjascode.com/wp-content/uploads/2025/repoImages/patricia/Laundry%20Pickup%20And%20Delivery%20Solution.webp) 
   
-  The Laundry Pickup And Delivery Solution frontend source code for our solution is completely open source. However, the API and backend is proprietary and can be accessed via a paid license. For more details, <a href="https://enatega.com/book-a-call/?utm_source=github&utm_medium=repo&utm_campaign=patricia-laundry-pickup-and-delivery-solution" target="_blank">click here</a>.a
+  The Laundry Pickup And Delivery Solution frontend source code for our solution is completely open source. However, the API and backend is proprietary and can be accessed via a paid license. For more details, <a href="https://enatega.com/?utm_source=github&utm_medium=repo&utm_campaign=patricia-laundry-pickup-and-delivery-solution" target="_blank">click here</a>.a
